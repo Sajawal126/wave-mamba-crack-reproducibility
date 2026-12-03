@@ -1,0 +1,139 @@
+{
+  "created_utc": "2026-12-03T04:52:47.034502+00:00",
+  "script": "Evaluate_CRACK500_B1_B2_Frozen_R2.py",
+  "partition": "val",
+  "dataset": "E:\\yolo26\\CRACK500\\valcrop.zip",
+  "dataset_sha256": "78974e47e7499aa2d40829e5171c87c8001055731aaa4a92aed5d8d67073718c",
+  "architecture": "E:\\yolo26\\Structure_WaveMamba_B0_B3\\main.py",
+  "architecture_sha256": "cbd84e436b654b518d4c76a82c7e6a3df8dbf285f74dfb6b2cf5480f102f54e8",
+  "checkpoint_records": [
+    {
+      "variant": "B1",
+      "seed": 42,
+      "checkpoint": "E:\\yolo26\\WaveMamba_Structure_Runs\\B1_seed42\\best_val.pth",
+      "checkpoint_sha256": "8436a53c25956fb962b1d1348325c39bed4cf79aa969a8fad35c4e5932ff2b6b",
+      "config": "E:\\yolo26\\WaveMamba_Structure_Runs\\B1_seed42\\configuration.json",
+      "config_sha256": "703b59d308f6092dc87a475fae694294b41dcc5963cc07aaf61658137bf16ed8",
+      "config_values": {
+        "data": "E:\\yolo26\\CRACK500",
+        "out": "E:\\yolo26\\WaveMamba_Structure_Runs",
+        "variant": "B1",
+        "size": 256,
+        "batch": 2,
+        "epochs": 16,
+        "lr": 0.0003,
+        "seed": 42,
+        "smoke": false
+      }
+    },
+    {
+      "variant": "B1",
+      "seed": 43,
+      "checkpoint": "E:\\yolo26\\WaveMamba_Structure_Runs\\B1_seed43\\best_val.pth",
+      "checkpoint_sha256": "27969ec19d54e46f54fc89a80f437f5604f82174072c1b31fbe4d3d78be9bd05",
+      "config": "E:\\yolo26\\WaveMamba_Structure_Runs\\B1_seed43\\configuration.json",
+      "config_sha256": "0a92a48d0d2572a2784420c80a97cb52cc68cfaf3865ac52d35b42e6388263e2",
+      "config_values": {
+        "data": "E:\\yolo26\\CRACK500",
+        "out": "E:\\yolo26\\WaveMamba_Structure_Runs",
+        "variant": "B1",
+        "size": 256,
+        "batch": 2,
+        "epochs": 16,
+        "lr": 0.0003,
+        "seed": 43,
+        "smoke": false
+      }
+    },
+    {
+      "variant": "B1",
+      "seed": 44,
+      "checkpoint": "E:\\yolo26\\WaveMamba_Structure_Runs\\B1_seed44\\best_val.pth",
+      "checkpoint_sha256": "b38054127d459ed555742db7b4f25cce53a8f39930da029d84a1458ddff66742",
+      "config": "E:\\yolo26\\WaveMamba_Structure_Runs\\B1_seed44\\configuration.json",
+      "config_sha256": "3738300c9695416474ac34687ced5da07565718be13f20965da862fc5f943328",
+      "config_values": {
+        "data": "E:\\yolo26\\CRACK500",
+        "out": "E:\\yolo26\\WaveMamba_Structure_Runs",
+        "variant": "B1",
+        "size": 256,
+        "batch": 2,
+        "epochs": 16,
+        "lr": 0.0003,
+        "seed": 44,
+        "smoke": false
+      }
+    },
+    {
+      "variant": "B2",
+      "seed": 42,
+      "checkpoint": "E:\\yolo26\\WaveMamba_Structure_Runs\\B2_seed42\\best_val.pth",
+      "checkpoint_sha256": "30cd78924936dfa79ff40ceb88014b4bdeff6bc2b9ec02e231ca0662e7f66d85",
+      "config": "E:\\yolo26\\WaveMamba_Structure_Runs\\B2_seed42\\configuration.json",
+      "config_sha256": "b98850d40f15fafaaae1cb5adc97fedf15db331903d1fd0668bef3ea4cff4f96",
+      "config_values": {
+        "data": "E:\\yolo26\\CRACK500",
+        "out": "E:\\yolo26\\WaveMamba_Structure_Runs",
+        "variant": "B2",
+        "size": 256,
+        "batch": 2,
+        "epochs": 16,
+        "lr": 0.0003,
+        "seed": 42,
+        "smoke": false
+      }
+    },
+    {
+      "variant": "B2",
+      "seed": 43,
+      "checkpoint": "E:\\yolo26\\WaveMamba_Structure_Runs\\B2_seed43\\best_val.pth",
+      "checkpoint_sha256": "b541b82e296ef2629e7fb6f6853f97cb83f12fc4377206f45b42fba4b22d3a26",
+      "config": "E:\\yolo26\\WaveMamba_Structure_Runs\\B2_seed43\\configuration.json",
+      "config_sha256": "63d4def44afd9e021add39c1aaf6178ae67ec8e2ff1e9591c97f334935b424a0",
+      "config_values": {
+        "data": "E:\\yolo26\\CRACK500",
+        "out": "E:\\yolo26\\WaveMamba_Structure_Runs",
+        "variant": "B2",
+        "size": 256,
+        "batch": 2,
+        "epochs": 16,
+        "lr": 0.0003,
+        "seed": 43,
+        "smoke": false
+      }
+    },
+    {
+      "variant": "B2",
+      "seed": 44,
+      "checkpoint": "E:\\yolo26\\WaveMamba_Structure_Runs\\B2_seed44\\best_val.pth",
+      "checkpoint_sha256": "76341b38ae6b4b42cfda4fceb95e82feba16f24734641a836f220aba57fd9723",
+      "config": "E:\\yolo26\\WaveMamba_Structure_Runs\\B2_seed44\\configuration.json",
+      "config_sha256": "014b4a0e2e3aa36230c86a7c9d1a6ad354134ed3716525c60ba7482f33a61828",
+      "config_values": {
+        "data": "E:\\yolo26\\CRACK500",
+        "out": "E:\\yolo26\\WaveMamba_Structure_Runs",
+        "variant": "B2",
+        "size": 256,
+        "batch": 2,
+        "epochs": 16,
+        "lr": 0.0003,
+        "seed": 44,
+        "smoke": false
+      }
+    }
+  ],
+  "threshold": 0.5,
+  "resize": [
+    256,
+    256
+  ],
+  "image": "RGB BILINEAR float32 /255",
+  "mask": "grayscale NEAREST >127; raw labels required to be 0/255",
+  "inference": "frozen weights; model.eval(); sigmoid; >=0.5; global pooled pixel counts",
+  "device": "cpu",
+  "torch_version": "2.9.1+cu128",
+  "numpy_version": "2.2.6",
+  "pillow_version": "12.3.0",
+  "metrics": "pooled global micro IoU/Dice/precision/recall; hard-clDice not evaluated",
+  "note": "Original validation-selected checkpoints; no test-based tuning."
+}

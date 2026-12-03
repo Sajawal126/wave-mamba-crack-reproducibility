@@ -1,0 +1,22 @@
+{
+  "artifact_type": "GitHub-public-reproducibility-candidate",
+  "prepared_utc_date": "2026-12-03",
+  "manuscript_status": "under second revision, not accepted",
+  "confirmed_independent_training_reproduction": false,
+  "confirmed_public_checkpoint_access": false,
+  "confirmed_source_photo_independence": false,
+  "model_architecture_sha256": "cbd84e436b654b518d4c76a82c7e6a3df8dbf285f74dfb6b2cf5480f102f54e8",
+  "validation_checkpoint_seed_roster": [
+    "B1_seed42",
+    "B1_seed43",
+    "B1_seed44",
+    "B2_seed42",
+    "B2_seed43",
+    "B2_seed44"
+  ],
+  "official_crack500_test_crops_per_checkpoint": 1124,
+  "checked_training_histories": 17,
+  "checked_epoch_records": 200,
+  "weight_bytes_bundled": false,
+  "dataset_image_bytes_bundled": false
+}

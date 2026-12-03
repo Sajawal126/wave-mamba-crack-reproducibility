@@ -1,0 +1,5 @@
+PASS: model-source fingerprint; six validation and six test runs
+PASS: 17 histories / 200 epoch records
+B1 validation 63.4394%, test 54.1832%
+B2 validation 62.5451%, test 51.7982%
+This is hash and arithmetic verification, not retraining.

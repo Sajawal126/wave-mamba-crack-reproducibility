@@ -1,0 +1,3 @@
+variant,seeds,n_validation_crops_per_seed,n_test_crops_per_seed,validation_mean_micro_iou_percent,validation_seed_sample_sd_pp,test_mean_micro_iou_percent,test_seed_sample_sd_pp,test_minus_validation_pp
+B1,"42,43,44",348,1124,63.43940456,1.49820943,54.18316658,0.90699136,-9.25623798
+B2,"42,43,44",348,1124,62.54511396,1.31890355,51.79817916,1.68825204,-10.7469348

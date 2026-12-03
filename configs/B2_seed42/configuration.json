@@ -1,0 +1,11 @@
+{
+  "data": "E:\\yolo26\\CRACK500",
+  "out": "E:\\yolo26\\WaveMamba_Structure_Runs",
+  "variant": "B2",
+  "size": 256,
+  "batch": 2,
+  "epochs": 16,
+  "lr": 0.0003,
+  "seed": 42,
+  "smoke": false
+}
